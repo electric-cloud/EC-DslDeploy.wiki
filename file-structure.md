@@ -37,6 +37,8 @@ Supported File structure
       - REP1
         - report.groovy
     - dashboards
+      - DASH1
+        - dashboard.groovy
 
    
  
