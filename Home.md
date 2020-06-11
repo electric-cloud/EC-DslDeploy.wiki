@@ -24,8 +24,9 @@ The full supported is available in this page file structure.
 
 Each level will provide 2 variables:
 
-objectName: a variable inherited from the directory name for that object
-objectDir: a variable indicating from where the file is read from the server so it can be used to read additional files (like the content of a step command)
+* objectName: a variable inherited from the directory name for that object
+* objectDir: a variable indicating from where the file is read from the server so it can be used to read additional files (like the content of a step command)
+
 Example:
 ```
 procedure procedureName,      // the name is inherited from the directory name
