@@ -12,12 +12,14 @@ You can deploy your code either from an ElectricFlow Artifact (best practice if 
 Structure
 The main structure is an "objects" directory then a nested directory for each element of this type that can contain an optional "properties" directory as well as an object.grooy (or .dsl). It can also repeat this set with sub-objects. Something like:
 
-`components`
- `|_ COMP1`
-   `|_ component.groovy`
-   `|_ properties`
-   `|_ processes`
-     `|_ PROC1`
+{code}
+components
+ |_ COMP1
+   |_ component.groovy
+   |_ properties
+   |_ processes
+     |_ PROC1
+{code}
 ...
 The full supported is available in this page file structure.
 
